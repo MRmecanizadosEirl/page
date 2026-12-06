@@ -18,7 +18,7 @@ const PRODUCTOS = [
     id: 1,
     nombre: "Protector de Cadena de Aluminio x4",
     categoria: "Piezas Mecanizadas",
-    precio: "S/ 1,800",
+    precio: "S/ 1,500",
     descripcion: "Juego de 4 protectores de cadena mecanizados en aluminio, acabado pulido. Fabricación por lote o por unidad según muestra o plano.",
     imagenes: ["img/protector-cadena-1.jpg", "img/protector-cadena-2.jpg"]
   },
@@ -26,7 +26,7 @@ const PRODUCTOS = [
     id: 2,
     nombre: "Máquina Peletizadora Industrial con Gusano Elevador",
     categoria: "Maquinaria",
-    precio: "S/ 75,000",
+    precio: "S/ 69,900",
     descripcion: "Peletizadora industrial para alimento balanceado con molino y gusano elevador. Estructura de acero, motor eléctrico. Fabricación bajo pedido.",
     imagenes: ["img/peletizadora-1.jpg", "img/peletizadora-2.jpg"]
   },
@@ -34,9 +34,9 @@ const PRODUCTOS = [
     id: 3,
     nombre: "Matriz y Rodillos para Peletizadora",
     categoria: "Repuestos Peletizadora",
-    precio: "Consultar",
+    precio: "S/ 3,900",
     descripcion: "Matriz perforada y rodillos de acero mecanizados con precisión. Se fabrican según el diámetro y la medida de pellet que necesites.",
-    imagenes: ["img/matriz-rodillos-1.jpg", "img/matriz-rodillos-2.jpg"]
+    imagenes: ["img/matriz-rodillos-1.jpg", "img/matriz-rodillos-2.jpg", "img/matriz-rodillos-3.jpg"]
   }
 
   // Para agregar otro producto, copia un bloque completo, pégalo aquí
