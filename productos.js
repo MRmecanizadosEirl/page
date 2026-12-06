@@ -36,7 +36,7 @@ const PRODUCTOS = [
     categoria: "Repuestos Peletizadora",
     precio: "S/ 3,900",
     descripcion: "Matriz perforada y rodillos de acero mecanizados con precisión. Se fabrican según el diámetro y la medida de pellet que necesites.",
-    imagenes: ["img/matriz-rodillos-1.jpg", "img/matriz-rodillos-2.jpg", "img/matriz-rodillos-3.jpg"]
+    imagenes: ["img/matriz-rodillos-1.jpg", "img/matriz-rodillos-2.jpg"]
   }
 
   // Para agregar otro producto, copia un bloque completo, pégalo aquí
